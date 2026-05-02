@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "testcafe": "testcafe",
+    "test": "npm run testcafe",
+    "test:headless": "testcafe chrome:headless"
+  },
+  "devDependencies": {
+    "testcafe": "^3.7.4"
+  }
+}
